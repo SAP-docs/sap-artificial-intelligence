@@ -191,7 +191,7 @@ The grounding management app lets you manage the lifecycle of your data pipeline
 		
 	")**  
 
--   **[Orchestration](orchestration-4953dc1.md "The orchestration service runs on SAP AI Core under the
+-   **[Orchestration](orchestration-cdd4847.md "The orchestration service runs on SAP AI Core under the
             global AI scenario orchestration. It provides
             unified access to multiple generative AI models through consistent code, configuration,
             and deployment.")**  

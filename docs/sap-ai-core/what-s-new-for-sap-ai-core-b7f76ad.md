@@ -102,6 +102,84 @@ Generative AI hub
 </td>
 <td valign="top">
 
+`SAP-RPT-Decisions` launched.
+
+`SAP-RPT-Decisions` is a foundation model designed for decision making tasks. It uses a few shot approach to return classification, scoring, and boolean \(yes/no\) judgments on your data. Response outputs include probabilities, confidence scores, and score legends for interpretability.
+
+For more information, see [SAP-RPT-Decisions](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/935509de7ab5447b8d8863fa70b3b995.html "") :arrow_upper_right:.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Announcement
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2026-10-22
+
+</td>
+<td valign="top">
+
+2026-10-22
+
+</td>
+<td valign="top">
+
+Unavailable
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP AI Core 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Generative AI hub 
+
+</td>
+<td valign="top">
+
 Prompt and orchestration management through prompt registry has been updated. You can now delete prompt template and orchestration config history, and delete all prompt templates or orchestration configs under a specific scenario.
 
 For more information, see [Delete Prompt Template History](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/fb3f449c95774ac4a9b0d7e2c8fcc051.html "") :arrow_upper_right:, [Delete All Prompt Templates under a specific Scenario](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/3dea3c16dec347db9382aed5b16320e8.html "") :arrow_upper_right:, [Delete Orchestration Config History](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/44f224b5dd854390b4c38f617c9fa952.html "") :arrow_upper_right: and [Delete All Orchestration Configs under a specific Scenario](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/6c566dd77a6340c0b7b1cb3bbe4ab42f.html "") :arrow_upper_right:.
@@ -299,6 +377,84 @@ SAP Business Technology Platform
 <td valign="top">
 
 2026-10-22
+
+</td>
+<td valign="top">
+
+Unavailable
+
+</td>
+<td valign="top">
+
+Not for sovereign cloud offerings
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+SAP AI Core 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Generative AI hub 
+
+</td>
+<td valign="top">
+
+The scheduled decommissioning date for the deprecated Orchestration V1 Workflow API has been extended from October 31, 2026 to December 31, 2026.
+
+Added support for the `reasoning_effort` value `"xhigh"` and to clarify that supported values vary by model. For broader compatibility, `"low"`, `"medium"`, and `"high"` remain the recommended starting points.
+
+For more information, see [Orchestration Workflow V1 (Deprecated)](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/b233648e0696461984410c38448fc81b.html "In a basic orchestration scenario, you can combine different modules from orchestration into a pipeline that can be executed with a single API call. Within the pipeline, the response from one module is used as the input for the next module.") :arrow_upper_right: and [Reasoning](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/b66b8a0e9d934db2b437da52667cb7f3.html "") :arrow_upper_right:.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Announcement
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2026-11-03
+
+</td>
+<td valign="top">
+
+2026-11-03
 
 </td>
 <td valign="top">
@@ -1254,7 +1410,7 @@ Generative AI hub
 
 Prompt templates and orchestration configs support pagination. This is useful when you have large numbers of templates and configs, and want to retrieve them in pages.
 
-For more information, see [Get a Prompt Template](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/bc8ceadd9e08423586994b1e30f0d117.html "") :arrow_upper_right:, [Get Prompt Template History](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/dc204cfa3dab48a18102192b342600bc.html "") :arrow_upper_right:, [Get Orchestration Configs](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/e8310f5318564eb588edd6a481f3f78b.html "") :arrow_upper_right:and [Get Orchestration Config History](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/743e913924a54fbd84198b3bcb695898.html "") :arrow_upper_right:.
+For more information, see [Get a Prompt Template](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/bc8ceadd9e08423586994b1e30f0d117.html "") :arrow_upper_right:, [Get Prompt Template History](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/dc204cfa3dab48a18102192b342600bc.html "") :arrow_upper_right:, [Get Orchestration Configs](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/e8310f5318564eb588edd6a481f3f78b.html "") :arrow_upper_right: and [Get Orchestration Config History](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/743e913924a54fbd84198b3bcb695898.html "") :arrow_upper_right:.
 
 </td>
 <td valign="top">
@@ -1639,7 +1795,7 @@ Generative AI hub
 </td>
 <td valign="top">
 
-Prompt Optimization includes additional evaluation techniques for evaluations response formatting.
+Prompt Optimization includes additional evaluation techniques for evaluation response formatting.
 
 For more information, see [Response Formatting](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/e8278623b0584e6eafe46ce9b679af6a.html "") :arrow_upper_right:
 
@@ -2637,7 +2793,7 @@ Generative AI hub
 </td>
 <td valign="top">
 
-New models are supported, including Claude Opus 4.7, GPT Realtime and Mistral Small. Additionally, Gemini-2.5 Flash support image generation.
+New models are supported, including Claude Opus 4.7, GPT Realtime and Mistral Small. Additionally, Gemini-2.5 Flash supports image generation.
 
 For more information, see SAP Note [3437766](https://me.sap.com/notes/3437766).
 
@@ -2943,7 +3099,7 @@ Administration
 
 mTLS certificate secrets are supported, enabling your AI workloads to securely authenticate to external services using mutual TLS \(mTLS\) without manual certificate management.
 
-For more information, see [Manage mTLS Certificate Secrets](https://help.sap.com/viewer/db13d59d17204c01b3b79c24fb82a19a/CLOUD/en-US/200810f61be6465ea79be0dc98615dd5.html "") :arrow_upper_right:.
+For more information, see [Manage mTLS Certificate Secrets](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/200810f61be6465ea79be0dc98615dd5.html "") :arrow_upper_right:.
 
 </td>
 <td valign="top">
@@ -4007,7 +4163,7 @@ Generative AI hub
 </td>
 <td valign="top">
 
-New models are supported, including Open AI GPT 5.2..
+New models are supported, including Open AI GPT 5.2.
 
 For more information, see SAP Note [3437766](https://me.sap.com/notes/3437766).
 
@@ -4938,7 +5094,7 @@ Generative AI hub
 </td>
 <td valign="top">
 
-You can define multiple model configuations in your orchestration workflow, enabling automatic fallbacks if processing fails \(for example, due to unsupported models in a region\).
+You can define multiple model configurations in your orchestration workflow, enabling automatic fallbacks if processing fails \(for example, due to unsupported models in a region\).
 
 For more information, see [Orchestration with Fallbacks](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/ff33cb8d121f4093901596c55170b815.html "") :arrow_upper_right:.
 
@@ -5090,7 +5246,7 @@ Generative AI hub
 </td>
 <td valign="top">
 
-You can optimize prompts to by evaluating them against a specified metric. The optimized prompt is saved, improving model performance and output quality with prompt reuse.
+You can optimize prompts by evaluating them against a specified metric. The optimized prompt is saved, improving model performance and output quality with prompt reuse.
 
 For more information, see [Prompt Optimization](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/f5af0bdc021041e0a3fb69ede1b4a545.html "") :arrow_upper_right:.
 
@@ -6238,7 +6394,7 @@ SAP BTP Cockpit
 </td>
 <td valign="top">
 
-A detailed consumption report is available in SAP BTP for Generative AI hub as the part of SAP AI Core service. You can see the consumption specific to an LLM model and Orchestration service, and consumption for each resource group.
+A detailed consumption report is available in SAP BTP for generative AI hub as part of the SAP AI Core service. You can see the consumption specific to an LLM model and Orchestration service, and consumption for each resource group.
 
 For more information, see [Metering and Pricing for Generative AI](metering-and-pricing-for-generative-ai-41e8d85.md).
 
@@ -6620,7 +6776,7 @@ Generative AI hub
 
 Additional selected models and model versions from Open AI are supported.
 
-For more information, see [3437766](https://me.sap.com/notes/3437766).
+For more information, see SAP Note [3437766](https://me.sap.com/notes/3437766).
 
 </td>
 <td valign="top">
@@ -6774,7 +6930,7 @@ Generative AI hub
 
 Prompt registry
 
-Prompt registry integrates prompt templates into SAP AI Core, making them discoverable across your applications and orchestration It reduces the complexity of dealing with prompt templates and leveraging integration capabilities.
+Prompt registry integrates prompt templates into SAP AI Core, making them discoverable across your applications and orchestration. It reduces the complexity of dealing with prompt templates and leveraging integration capabilities.
 
 For more information, see [Prompt Registry](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/5392e7dbbdef4011ab511f33416aa8b1.html "Manage the life cycle of your prompts, from design to runtime.") :arrow_upper_right:.
 
@@ -10189,7 +10345,7 @@ Deployment Duration Variable
 </td>
 <td valign="top">
 
-You can now limit the duration of a deployment by specifying the length of time that it should run for, in whole minutes hours or days.
+You can now limit the duration of a deployment by specifying the length of time that it should run for, in whole minutes, hours, or days.
 
 </td>
 <td valign="top">
@@ -10413,7 +10569,7 @@ API Deprecation and Decommissioning
 </td>
 <td valign="top">
 
-API endpoints `POST /lm/configurations/{configurationId}/executions`, `POST /lm/configurations/{configurationId}/deployments`, `GET lm/kpis` and `GET /analytics/resourceGroups` are deprecated. Please update your existing API calls. For timetables and more information, see SAP Note [3239609](https://me.sap.com/notes/3239609).
+API endpoints `POST /lm/configurations/{configurationId}/executions`, `POST /lm/configurations/{configurationId}/deployments`, `GET /lm/kpis` and `GET /analytics/resourceGroups` are deprecated. Please update your existing API calls. For timetables and more information, see SAP Note [3239609](https://me.sap.com/notes/3239609).
 
 </td>
 <td valign="top">
@@ -10935,7 +11091,7 @@ Additional Query Parameter for Metrics
 </td>
 <td valign="top">
 
-The `$select` query parameter can be used to retrieve metric resource data, such as metrics or custom info selectively. For more information see, [Querying Metric Data](https://help.sap.com/docs/AI_CORE/2d6c5984063c40a59eda62f4a9135bee/f25046fbda39417b8bc66991606b428d.html?version=CLOUD&q=querying) .
+The `$select` query parameter can be used to retrieve metric resource data, such as metrics or custom info selectively. For more information, see [Querying Metric Data](https://help.sap.com/docs/AI_CORE/2d6c5984063c40a59eda62f4a9135bee/f25046fbda39417b8bc66991606b428d.html?version=CLOUD) .
 
 </td>
 <td valign="top">
@@ -11083,7 +11239,7 @@ Resource Group Id Length Extended
 </td>
 <td valign="top">
 
-The resource group Id length was limited to 10 characters, however longer Ids are now supported. Ids must be of length minimum: 3, maximum: 253. The first and last characters must be either a lower case letter, an upper case letter or, a number. Character entries from the second to penultimate, must be either a lower case letter, an upper case letter, a number, a full stop, or a hyphen. No other special characters are permitted.
+The resource group Id length was limited to 10 characters, however longer Ids are now supported. Ids must be of length minimum: 3, maximum: 253. The first and last characters must be either a lower case letter, an upper case letter, or a number. Character entries from the second to penultimate, must be either a lower case letter, an upper case letter, a number, a full stop, or a hyphen. No other special characters are permitted.
 
 </td>
 <td valign="top">

@@ -280,6 +280,11 @@ SAP AI Launchpad is a multitenant software as a service \(SaaS\) application on 
 		provides a scalable infrastructure for AI model management, with usage-based pricing that
 		lets you pay only for the resources you use.")**  
 SAP AI Core provides a scalable infrastructure for AI model management, with usage-based pricing that lets you pay only for the resources you use.
+-   **[Metering and Pricing for Generative AI](metering-and-pricing-for-generative-ai-41e8d85.md "The use of generative AI in SAP AI Core is measured
+		using tokens, which are converted into capacity units based on input and output volume.
+		Billing is calculated according to these capacity units and varies by model type and usage
+		pattern.")**  
+The use of generative AI in SAP AI Core is measured using tokens, which are converted into capacity units based on input and output volume. Billing is calculated according to these capacity units and varies by model type and usage pattern.
 
 **Related Information**  
 

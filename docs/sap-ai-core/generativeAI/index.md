@@ -9,6 +9,7 @@
     -   Regional Availabilty
         -   [Model Availability by Region](model-availability-by-region-3794e87.md)
         -   [Feature Availability by Region](feature-availability-by-region-d8e5363.md)
+        -   [Hardware Instance Type Availability by Region](hardware-instance-type-availability-by-region-7c16237.md)
     -   [Models](models-6440777.md)
         -   [Supported Models](supported-models-509e588.md)
         -   [AWS Bedrock](aws-bedrock-6a81f85.md)
@@ -33,6 +34,7 @@
                 -   [SAP-RPT-TS](sap-rpt-ts-17b4b44.md)
                     -   [Inference Request Overview](inference-request-overview-97e58a1.md)
                     -   [Sample Inference Requests and Responses](sample-inference-requests-and-responses-c32103c.md)
+                -   [SAP-RPT-Decisions](sap-rpt-decisions-935509d.md)
             -   SAP-ABAP
                 -   [SAP-ABAP-1](sap-abap-1-d197270.md)
                     -   [Example Payloads for Inferencing: SAP-ABAP-1](example-payloads-for-inferencing-sap-abap-1-9ea7333.md)
@@ -251,8 +253,6 @@
                     -   [API Specification](api-specification-e7f9915.md)
                     -   [Prediction Examples for Tabular AI Orchestration](prediction-examples-for-tabular-ai-orchestration-2577090.md)
                     -   [Troubleshooting](troubleshooting-46af3f9.md)
-            -   [Integrating SAP Business Data Cloud with SAP AI Core](integrating-sap-business-data-cloud-with-sap-ai-core-30afaf5.md)
-                -   [Grant SAP AI Core Access to Data Products](grant-sap-ai-core-access-to-data-products-8bd58cb.md)
     -   [Optimizations](optimizations-e50489d.md)
         -   Prerequisites
             -   [Register an Object Store for Optimizations](register-an-object-store-for-optimizations-54068a9.md)
@@ -299,6 +299,13 @@
             -   Manage Generic Secrets
                 -   [Update a Generic Secret](update-a-generic-secret-b5d5970.md)
                 -   [Delete a Generic Secret](delete-a-generic-secret-d5d5187.md)
+        -   [Manage mTLS Certificate Secrets](manage-mtls-certificate-secrets-200810f.md)
+            -   [Create an mTLS Certificate Secret](create-an-mtls-certificate-secret-d3a4678.md)
+            -   [Consume mTLS Certificate Secrets](consume-mtls-certificate-secrets-6845793.md)
+            -   [List mTLS Certificate Secrets](list-mtls-certificate-secrets-c346719.md)
+            -   [Get Details of an mTLS Certificate Secret](get-details-of-an-mtls-certificate-secret-ec96ce1.md)
+            -   [Rotate an mTLS Certificate Secret](rotate-an-mtls-certificate-secret-e427cc3.md)
+            -   [Delete an mTLS certificate secret](delete-an-mtls-certificate-secret-0268aba.md)
         -   [Prompt Registry](prompt-registry-5392e7d.md)
             -   [Prompt Template Management](prompt-template-management-e21c3e5.md)
                 -   [Create a Prompt Template \(Imperative\)](create-a-prompt-template-imperative-92453a7.md)

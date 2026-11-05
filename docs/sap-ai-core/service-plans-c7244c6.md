@@ -228,10 +228,6 @@ Alternatively, you can request an increase to your quota by creating a ticket on
 
 Each tenant can have a maximum of five tenant-wide secrets. If you reach this limit, you receive an error message. To free up space, delete tenant-wide secrets as described at [Delete a Generic Secret](https://help.sap.com/viewer/b9f48eb4a993445b863a55dd4d38f64d/CLOUD/en-US/d5d5187da4d2483baa6a203f1bcbe33a.html "") :arrow_upper_right:. Alternatively, submit a ticket to request an increase in your quota.
 
--   **[Update a Service Plan](update-a-service-plan-924f892.md "Update your SAP AI Core service instance from the standard plan to
-		the extended plan while keeping your data and models.")**  
-Update your SAP AI Core service instance from the standard plan to the extended plan while keeping your data and models.
-
 **Related Information**  
 
 

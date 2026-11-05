@@ -27,7 +27,7 @@ Key features include:
 
 `SAP-ABAP-1` can only be accessed via the Orchestration service of the generative AI hub. Make sure you have met the following prerequisites before you start:
 
--   You are onboarded to SAP AI Core and have an SAP AI Core service instance and service key. For more information, see [Initial Setup](https://help.sap.com/viewer/2d6c5984063c40a59eda62f4a9135bee/CLOUD/en-US/38c4599432d74c1d94e70f7c955a717d.html "Get started with SAP AI Core using the standard procedures for the SAP BTP, Cloud Foundry environment or Kyma environment.") :arrow_upper_right:.
+-   You are onboarded to SAP AI Core and have an SAP AI Core service instance and service key. For more information, see [Initial Setup](https://help.sap.com/viewer/2d6c5984063c40a59eda62f4a9135bee/CLOUD/en-US/38c4599432d74c1d94e70f7c955a717d.html "Get started with SAP AI Core using the standard procedures for the Cloud Foundry environment or Kyma environment.") :arrow_upper_right:.
 
 -   You are using the extended service plan. For more information, see [Service Plans](https://help.sap.com/viewer/2d6c5984063c40a59eda62f4a9135bee/CLOUD/en-US/c7244c6a7e3b4ffc928a2564c216e7c7.html "The SAP AI Core service plan you choose determines pricing, conditions of use, resources, available services, and hosts.") :arrow_upper_right: and [Update a Service Plan](https://help.sap.com/viewer/2d6c5984063c40a59eda62f4a9135bee/CLOUD/en-US/924f892e67b7443fbb4476b3e81959b2.html "Update your SAP AI Core service instance from the standard plan to the extended plan while keeping your data and models.") :arrow_upper_right:.
 

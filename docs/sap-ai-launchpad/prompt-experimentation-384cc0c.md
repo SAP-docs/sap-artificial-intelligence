@@ -43,15 +43,7 @@
 
 3.  Input your prompt:
 
-    1.  **Optional:** Enter a name for your prompt.
-
-        Not available to the `genai_experimenter` or `prompt_experimenter` roles.
-
-    2.  **Optional:** Enter a collection name. Collection names are case sensitive.
-
-        Not available to the `genai_experimenter` or `prompt_experimenter` roles.
-
-    3.  You can open a saved template using the :open_file_folder: icon, or create a new template by entering your input data in the *Message* boxand assign a role to your message using the tabs. You can add more message blocks using the :heavy_plus_sign:.
+    1.  You can open a saved template using the :open_file_folder: icon, or create a new template by entering your input data in the *Message* boxand assign a role to your message using the tabs. You can add more message blocks using the :heavy_plus_sign:.
 
         For selected models, image and pdf inputs are supported, and can be added using the <span class="SAP-icons-V5"></span> \(add document\)icon or copy and paste.
 
@@ -62,9 +54,9 @@
         > ### Tip:  
         > If the result of paste \([ctrl\] + [v\]  or [cmd\] + [v\] \) is not as expected, use [ctrl\] + [shift\] + [v\]  or [cmd\] + [shift\] + [v\] .
 
-    4.  Use the <span class="SAP-icons-V5"></span> \(Syntax\) icon to add variables to your prompt, and define them in the *Variable Definitions* section.
+    2.  Use the <span class="SAP-icons-V5"></span> \(Syntax\) icon to add variables to your prompt, and define them in the *Variable Definitions* section.
 
-    5.  **Optional:** Choose a model.
+    3.  **Optional:** Choose a model.
 
         If you do not choose a model, the default model will be used.
 
@@ -72,14 +64,14 @@
 
         ![Screenshot of the SAP AI Launchpad user interface](images/configure_chat_4732b30.png)
 
-    6.  **Optional:** Adjust the parameters to refine the generated response.
+    4.  **Optional:** Adjust the parameters to refine the generated response.
 
 
 
         > ### Tip:  
         > Different models support different parameters and values. For more information, see the documentation from the model provider. Also see [Models and Scenarios in the Generative AI Hub](models-and-scenarios-in-the-generative-ai-hub-fef463b.md).
 
-    7.  **Optional:** Add tools to your prompt by definining actions that the model can perform.
+    5.  **Optional:** Add tools to your prompt by definining actions that the model can perform.
 
         Tools must include a `type`, and a `function` object with a `name`, and be entered in JSON format.
 
@@ -107,7 +99,7 @@
         > }
         > ```
 
-    8.  **Optional:** Add a response format to your prompt by definining an output schema for the model to follow.
+    6.  **Optional:** Add a response format to your prompt by definining an output schema for the model to follow.
 
         Response formats must have a `name` and be entered in JSON format.
 
@@ -155,7 +147,7 @@
         > }
         > ```
 
-    9.  **Optional:** Add meaningful tags and notes to the metadata.
+    7.  **Optional:** Add meaningful tags and notes to the metadata.
 
         Not available to the `genai_experimenter` or `prompt_experimenter` roles.
 

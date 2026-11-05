@@ -8,7 +8,7 @@ Configure the required entitlements to make SAP AI Core accessible in your subac
 
 ## Procedure
 
-1.  In SAP BTP cockpit, navigate to your global account and choose *Entitlements* and then *Entity Assignments*.
+1.  In cockpit, navigate to your global account and choose *Entitlements* and then *Entity Assignments*.
 
 2.  Use the input help to select your subaccount and click *Edit*.
 
@@ -35,4 +35,7 @@ Configure the required entitlements to make SAP AI Core accessible in your subac
 -   **[Service Plans](service-plans-c7244c6.md "The SAP AI Core service plan you choose determines pricing,
 		conditions of use, resources, available services, and hosts.")**  
 The SAP AI Core service plan you choose determines pricing, conditions of use, resources, available services, and hosts.
+-   **[Update a Service Plan](update-a-service-plan-924f892.md "Update your SAP AI Core service instance from the standard plan to
+		the extended plan while keeping your data and models.")**  
+Update your SAP AI Core service instance from the standard plan to the extended plan while keeping your data and models.
 

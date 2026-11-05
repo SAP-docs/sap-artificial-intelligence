@@ -13,16 +13,17 @@ Orchestration supports models with reasoning capabilities. Reasoning is harmoniz
 
 To enable reasoning, set the `reasoning_effort` parameter in the model configuration. When set, the model is instructed to perform reasoning before producing a response.
 
-The following values are supported:
+The possible values are:
 
 -   `"minimal"`
 -   `"low"`
 -   `"medium"`
 -   `"high"`
--   `"none"` \(disables reasoning when possible\)
+-   `"xhigh"`
+-   `"none"` \(disables reasoning where supported\)
 
 > ### Note:  
-> Not all models support the full range of configuration options. Where possible, orchestration maps unsupported values to the closest equivalent. For example, `"minimal"`, `"low"` and `"medium"` are mapped to`"high"` for `mistralai--mistral-small` because the model only supports `"none"` or `"high"`.
+> Not all models support the full range of configuration options. Supported values vary by model. If you're unsure which value to use, start with `low`, `medium`, or `high`, as these values are widely supported. When possible, orchestration maps unsupported values to the closest supported equivalent.
 
 
 

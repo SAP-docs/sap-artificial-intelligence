@@ -12,7 +12,7 @@ The TabPFN-3.5 Plus model lets you solve prediction problems using tabular data 
 
 Before using TabPFN-3.5 in the generative AI hub, complete the onboarding steps required for SAP AI Core.
 
--   You've completed the tasks described in [Initial Setup](https://help.sap.com/viewer/2d6c5984063c40a59eda62f4a9135bee/CLOUD/en-US/38c4599432d74c1d94e70f7c955a717d.html "Get started with SAP AI Core using the standard procedures for the SAP BTP, Cloud Foundry environment or Kyma environment.") :arrow_upper_right:.
+-   You've completed the tasks described in [Initial Setup](https://help.sap.com/viewer/2d6c5984063c40a59eda62f4a9135bee/CLOUD/en-US/38c4599432d74c1d94e70f7c955a717d.html "Get started with SAP AI Core using the standard procedures for the Cloud Foundry environment or Kyma environment.") :arrow_upper_right:.
 -   You're using the **extended** service plan, which is required for the generative AI hub.
 
 

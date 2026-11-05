@@ -2,13 +2,13 @@
 
 # Create a Subaccount
 
-Create a subaccount in your global account using the SAP BTP cockpit.
+Create a subaccount in your global account using the cockpit.
 
 
 
 ## Procedure
 
-1.  In the SAP BTP cockpit, choose *Account Explorer* and then click *Create* \> *Subaccount*.
+1.  In the cockpit, choose *Account Explorer* and then click *Create* \> *Subaccount*.
 
     ![Screenshot of the SAP AI Launchpad user interface](images/Create_Subaccount_5178ebd.png)
 

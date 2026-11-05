@@ -23,7 +23,7 @@ During the update, all metadata and transaction data, including trained models, 
 
 ## Procedure
 
-1.  Open your global account in the SAP BTP cockpit.
+1.  Open your global account in the cockpit.
 
 2.  Go to your subaccount.
 

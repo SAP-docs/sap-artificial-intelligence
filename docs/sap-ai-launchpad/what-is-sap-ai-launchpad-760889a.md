@@ -31,7 +31,7 @@ SAP AI Launchpad is a multitenant software as a service \(SaaS\) application on 
 
 ## Environment
 
-This service is available in the SAP BTP, Cloud Foundry environment.
+This service is available in the Cloud Foundry environment.
 
 
 

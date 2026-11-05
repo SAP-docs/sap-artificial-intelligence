@@ -6,7 +6,7 @@
 
 ## Procedure
 
-1.  In SAP BTP cockpit, navigate to your subaccount within your global account and choose *Service Marketplace*.
+1.  In cockpit, navigate to your subaccount within your global account and choose *Service Marketplace*.
 
     You will see a tile for SAP AI Core.
 

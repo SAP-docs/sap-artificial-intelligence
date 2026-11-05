@@ -141,7 +141,7 @@ You can choose from the following strategies for each filter:
 
 -   `after_last_role`
 
-    This strategy finds the last message with the specified role in the combined message list, and filters every message that follows it. Supported roles are `system`, `user`, `assistant`, `developer`, and `tool`. If no message with the specified role exists in the combined list, all messages are filtered.
+    This strategy finds the last message with the specified role in the combined message list, and filters every message that follows it. Supported roles are `system`, `user`, `assistant`, `developer`, and `tool`. If no message with the specified role exists in the combined list, filtering is skipped.
 
 -   `last_messages`
 

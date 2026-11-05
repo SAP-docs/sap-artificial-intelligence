@@ -9,7 +9,7 @@ The service offers various plans, including a standard, and extended plan. If yo
 We offer the following model options:
 
 -   Generative AI with SAP-hosted, SAP-managed, and remote foundation models, and pipelines such as grounding
--   Predictive AI with your custom AI models
+-   Custom AI with your custom AI models
 
 You have the flexibility to select the model options that best suit your needs.
 
@@ -33,7 +33,7 @@ For more information about the potential costs associated with using custom AI m
 
 ## Consumption Information
 
-To see detailed consumption information in SAP BTP cockpit, open your global account and click *Usage* from the navigation panel. Filter by AI Core and click Export. The report contains generative AI hub model consumption under *Applications* and resource group level consumption under *instance*.
+To see detailed consumption information in cockpit, open your global account and click *Usage* from the navigation panel. Filter by AI Core and click Export. The report contains generative AI hub model consumption under *Applications* and resource group level consumption under *instance*.
 
 For more information, see [Monitoring Usage and Consumption Costs in Your Global Account in SAP BTP.](https://help.sap.com/docs/BTP/65de2977205c403bbc107264b8eccf4b/de6f0db8919f4e6f97e54bc4ddaf2ab8.html)
 

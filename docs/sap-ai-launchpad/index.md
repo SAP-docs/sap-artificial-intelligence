@@ -39,7 +39,7 @@ Explore the concepts around SAP AI Launchpad and learn how to provision the serv
         -   Prompt Editor
             -   [Prompt Experimentation](prompt-experimentation-384cc0c.md)
             -   [Save a Template](save-a-template-49d4248.md)
-        -   [Orchestration](orchestration-4953dc1.md)
+        -   [Orchestration](orchestration-cdd4847.md)
             -   [Create a Deployment for Orchestration](create-a-deployment-for-orchestration-4344c5b.md)
             -   AI Data Management
                 -   [Create a Resource Group for AI Data Management](create-a-resource-group-for-ai-data-management-36ddabf.md)
