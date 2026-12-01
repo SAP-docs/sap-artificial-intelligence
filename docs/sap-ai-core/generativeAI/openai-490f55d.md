@@ -665,7 +665,11 @@ If you want to remove a model, delete its deployment. For more information, see 
 
 [Access the Chat Completion using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/foundation-models/openai/chat-completion)
 
+[Access the Chat Completion using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/gen-ai-hub#openai)
+
 [Access the Embedding using the SAP AI SDK for Java](https://sap.github.io/ai-sdk/docs/java/foundation-models/openai/embedding)
 
 [Access the Embedding using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/foundation-models/openai/embedding)
+
+[Access the Embedding using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/gen-ai-hub#openai-1)
 

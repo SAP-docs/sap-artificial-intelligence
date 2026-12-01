@@ -127,13 +127,15 @@ You can use sap-ai-sdk-gen to:
 </td>
 <td valign="top">
 
+-   [GitHub Repository](https://github.com/SAP/ai-sdk-python)
+
 -   [Pypi Base](https://pypi.org/project/sap-ai-sdk-base/)
 
 -   [Pypi Core](https://pypi.org/project/sap-ai-sdk-core/)
 
 -   [Pypi Gen](https://pypi.org/project/sap-ai-sdk-gen/)
 
--   [Documentation](https://help.sap.com/doc/generative-ai-hub-sdk/CLOUD/en-US/index.html)
+-   [Documentation](https://sap.github.io/ai-sdk/docs/python/overview)
 
 
 
