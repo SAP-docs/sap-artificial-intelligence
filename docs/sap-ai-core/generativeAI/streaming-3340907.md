@@ -643,3 +643,5 @@ If an error occurs, orchestration sends a single data event containing the error
 
 [Access the Streaming using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#streaming)
 
+[Access the Streaming using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/orchestration-service2#streaming)
+

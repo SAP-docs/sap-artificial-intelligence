@@ -171,3 +171,5 @@ For information about provider-specific request and response fields, see [Provid
 
 [Access the Harmonized API using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#harmonized-api)
 
+[Access the Harmonized API using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/prompt-registry)
+

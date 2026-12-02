@@ -500,3 +500,5 @@ To mask entities based on regular expressions, use custom entities. For more inf
 
 [Access the Data Masking using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#data-masking)
 
+[Access the Data Masking using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/orchestration-service2#data-masking)
+

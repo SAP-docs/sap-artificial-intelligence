@@ -258,3 +258,5 @@ Orchestration can also be used in chat scenarios. The following example shows ho
 
 [Access the Templating using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#templating)
 
+[Access the Templating using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/orchestration-service2#step-1-define-the-template)
+

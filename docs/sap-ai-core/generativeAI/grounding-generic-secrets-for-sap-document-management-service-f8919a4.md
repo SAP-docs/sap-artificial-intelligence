@@ -238,3 +238,5 @@ After registering your repository with grounding, you can use the document groun
 
 [Access the Document Grounding using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/ai-core/document-grounding)
 
+[Access the Document Grounding using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/document-grounding)
+

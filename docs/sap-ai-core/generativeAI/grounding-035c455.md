@@ -426,3 +426,5 @@ For more information, see [Retrieval API](retrieval-api-281e8cf.md).
 
 [Access the Grounding using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#grounding)
 
+[Access the Grounding using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/document-grounding)
+
