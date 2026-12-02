@@ -241,3 +241,5 @@ For example:
 
 [Access the Embedding using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/embedding)
 
+[Access the Embedding using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/orchestration-service2#embeddings)
+

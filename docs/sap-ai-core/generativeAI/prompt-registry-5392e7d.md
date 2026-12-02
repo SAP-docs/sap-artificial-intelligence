@@ -25,3 +25,5 @@ Manage the life cycle of your prompts, from design to runtime.
 
 [Access the Prompt Registry using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#prompt-registry)
 
+[Access the Prompt Registry using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/prompt-registry)
+

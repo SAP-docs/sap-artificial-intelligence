@@ -9059,14 +9059,14 @@ SAP AI Core
 </td>
 <td valign="top">
 
-generative AI hub SDK
+SAP Cloud SDK for AI
 
 </td>
 <td valign="top">
 
-The generative AI hub SDK is now available.
+The SAP Cloud SDK for AI is now available.
 
-For more information, see [generative AI hub SDK](https://pypi.org/project/generative-ai-hub-sdk/).
+For more information, see [SAP Cloud SDK for AI](https://sap.github.io/ai-sdk/).
 
 </td>
 <td valign="top">

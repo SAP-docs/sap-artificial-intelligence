@@ -224,3 +224,5 @@ To filter a fixed number of the most recent messages instead, use `last_messages
 
 [Access the Filtering using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#content-filtering)
 
+[Access the Filtering using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/orchestration-service2#content-filtering)
+

@@ -296,3 +296,5 @@ If you want to remove a model, delete its deployment. For more information, see 
 
 [Access the Streaming using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/foundation-models/openai/chat-completion#streaming)
 
+[Access the Streaming using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/streaming#openai)
+

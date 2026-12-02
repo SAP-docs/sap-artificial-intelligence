@@ -161,3 +161,5 @@ The response indicates that the output is filtered because it has severity ratin
 
 [Access the Filtering using the SAP AI SDK for JavaScript](https://sap.github.io/ai-sdk/docs/js/orchestration/chat-completion#content-filtering)
 
+[Access the Filtering using the SAP AI SDK for Python](https://sap.github.io/ai-sdk/docs/python/examples/orchestration-service2#content-filtering)
+
